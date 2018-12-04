@@ -1,6 +1,6 @@
 Welcome to the thefremen wiki!
 
-This is a plugin.py to use with Domoticz, it works with a legacy piece of hardware made by RFXCOM, a 433Mhz sensor monitoring device with an Ethernet port to connect to it. If your device does not look like this (below), I doubt this code will work, and even if it does look like that, the code might not work for you. (e.g. version differences)
+UNDERDEVELOPMENT: This will be a plugin.py to use with Domoticz.  The plugin connects over Ethernet to a legacy piece of hardware that was made by RFXCOM and has long been discontinued (no trace of it on their site even).  It is a 433Mhz sensor monitoring device with an Ethernet port. If your device does not look the (below) this code is not for you, and even if you have something that does look like that, the code might not work. (e.g. due to quirky version differences)
 
 ![](https://github.com/plasticfist/thefremen/blob/master/RFXLAN.jpg)
 ![](https://github.com/plasticfist/thefremen/blob/master/waybackmachine2007-LAN_s.jpg)
